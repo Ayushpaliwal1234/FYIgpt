@@ -180,22 +180,6 @@ MONGODB_URL=mongodb://localhost:27017/gpt-chat
 OPENROUTER_API_KEY=your_openrouter_api_key_here
 ```
 
-## 🚀 Deployment
-
-### Backend Deployment
-1. Set up MongoDB Atlas or your preferred MongoDB hosting
-2. Deploy to platforms like Heroku, Railway, or Vercel
-3. Configure environment variables in your hosting platform
-
-### Frontend Deployment
-1. Build the frontend:
-   ```bash
-   npm run build
-   ```
-2. Deploy the `dist` folder to platforms like Netlify, Vercel, or GitHub Pages
-3. Update API endpoints to point to your deployed backend
-
-
 ## 👨‍💻 Author
 
 **Aayush Paliwal**
@@ -219,3 +203,4 @@ OPENROUTER_API_KEY=your_openrouter_api_key_here
 - [ ] Search within conversations
 
 **Happy Chatting! 🤖💬**
+
